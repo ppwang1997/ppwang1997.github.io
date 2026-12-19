@@ -183,7 +183,9 @@ time { display: block; margin-bottom: 6px; color: var(--muted); font-size: 0.84r
 
 .community-grid li { margin-bottom: 9px; overflow-wrap: anywhere; }
 
-.honors-list h3 { min-width: 0; margin-bottom: 0; }
+.honors-list h3 { min-width: 0; margin-bottom: 0; font-weight: 400; }
+
+.honors-list .honor-major h3 { font-weight: 700; }
 
 .honors-list h3 a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
