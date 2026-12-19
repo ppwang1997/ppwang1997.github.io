@@ -7,7 +7,11 @@ filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;
 
-    filterButtons.forEach((item) => item.classList.toggle("is-active", item === button));
+    filterButtons.forEach((item) => {
+      const active = item === button;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
     publications.forEach((item) => {
       item.classList.toggle("is-hidden", filter !== "all" && item.dataset.type !== filter);
     });
@@ -34,3 +38,5 @@ window.addEventListener("load", setActiveNav);
 backToTop.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
+
+document.querySelector("#year").textContent = new Date().getFullYear();
