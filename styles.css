@@ -171,13 +171,7 @@ time { display: block; margin-bottom: 6px; color: var(--muted); font-size: 0.84r
 
 .service-detail { min-width: 0; }
 
-.service-label { margin-bottom: 6px; color: var(--ink); font-weight: 650; }
-
-.service-detail ul + .service-label { margin-top: 18px; }
-
 .service-memberships { margin-bottom: 0; color: var(--muted); }
-
-.service-memberships + .service-label { margin-top: 18px; }
 
 .community-grid ul { margin: 0; padding-left: 18px; }
 
