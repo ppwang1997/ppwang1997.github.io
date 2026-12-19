@@ -195,6 +195,16 @@ time { display: block; margin-bottom: 6px; color: var(--muted); font-size: 0.84r
 
 .honors-list p { grid-column: 2; }
 
+.honors-list > article:nth-of-type(10) { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+
+.honors-more { margin-top: 20px; border-top: 1px solid var(--line); }
+
+.honors-more summary { padding: 14px 0; color: var(--accent); font-size: 0.9rem; font-weight: 650; cursor: pointer; }
+
+.honors-more[open] summary { margin-bottom: 12px; }
+
+.honors-more:not([open]) .honors-collapse-label, .honors-more[open] .honors-expand-label { display: none; }
+
 .contact-section { display: flex; justify-content: space-between; gap: 30px; padding-top: 66px; padding-bottom: 66px; border-bottom: 1px solid var(--line); }
 
 .contact-section h2 { max-width: 500px; font-size: 1.65rem; }
