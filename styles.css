@@ -125,8 +125,6 @@ time { display: block; margin-bottom: 6px; color: var(--muted); font-size: 0.84r
 
 .publication-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
 
-.publication-note { margin: -8px 0 18px; color: var(--muted); font-size: 0.85rem; }
-
 .filter-bar { display: inline-flex; align-items: center; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 6px; white-space: nowrap; }
 
 .filter-button { border: 0; border-radius: 4px; padding: 7px 10px; color: var(--muted); background: none; cursor: pointer; font-size: 0.83rem; }
@@ -137,17 +135,23 @@ time { display: block; margin-bottom: 6px; color: var(--muted); font-size: 0.84r
 
 .publication-list { margin: 0; padding: 0; list-style: none; counter-reset: publications; }
 
-.publication-item { display: grid; grid-template-columns: 34px minmax(0, 1fr) 142px; gap: 14px; padding: 16px 0; border-top: 1px solid var(--line); counter-increment: publications; }
+.publication-item { display: grid; grid-template-columns: 34px minmax(0, 1fr) 180px; gap: 14px; padding: 16px 0; border-top: 1px solid var(--line); counter-increment: publications; }
 
 .publication-item::before { content: counter(publications, decimal-leading-zero); color: var(--muted); font-size: 0.83rem; }
 
 .publication-item p { min-width: 0; margin: 0; font-size: 0.94rem; line-height: 1.65; overflow-wrap: anywhere; }
+
+.publication-item p a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+
+.publication-item p a:hover { color: var(--accent); }
 
 .publication-item span { color: var(--accent); font-size: 0.82rem; text-align: right; }
 
 .publication-item.is-hidden { display: none; }
 
 .project-list h3 { margin-bottom: 5px; }
+
+.project-type { color: var(--muted); font-size: 0.85em; font-weight: 400; }
 
 .community-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 
